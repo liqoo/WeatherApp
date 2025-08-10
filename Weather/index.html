@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Weather App</title>
+	<link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+	<div class="wrapper">
+		<form id="city-form" class="city-form" autocomplete="off">
+			<input type="text" id="city-input" placeholder="Enter city name" required />
+			<button type="submit">Search</button>
+			<ul id="suggestions" class="suggestions-list"></ul>
+		</form>
+
+		<div class="location-btn-wrapper" style="text-align: center; margin-bottom: 20px;">
+			<button id="locate-btn" type="button">Detect My Location</button>
+		</div>
+
+		<div id="weather" class="weather">
+			<div class="weather-effects"></div>
+			<div class="weather__header">
+				<div class="weather__main">
+					<div class="weather__city">London</div>
+					<div class="weather__status">Sun</div>
+				</div>
+				<div class="weather__icon">
+					<img src="#" alt="Weather Icon" />
+				</div>
+				<div class="weather__temp">29</div>
+				<div class="weather__feels-like">Feels like: 20</div>
+			</div>
+		</div>
+	</div>
+
+	<script src="./js/script.js"></script>
+</body>
+
+</html>
